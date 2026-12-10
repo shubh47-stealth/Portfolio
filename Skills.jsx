@@ -112,15 +112,39 @@ const CORE_SKILLS = [
   },
   {
     number: "03",
-    name: "Java",
+    name: "Tailwind CSS",
     description:
-      "Used to strengthen programming fundamentals, problem-solving, and understanding of object-oriented programming.",
+      "Used to build responsive, utility-first styling for clean and consistent interfaces.",
   },
   {
     number: "04",
+    name: "Firebase",
+    description:
+      "Used for authentication, a real-time database, and security rules behind a full-stack React application.",
+  },
+  {
+    number: "05",
     name: "Python",
     description:
       "Used for backend logic, scripting, and working with AI-oriented tools and APIs.",
+  },
+  {
+    number: "06",
+    name: "FastAPI",
+    description:
+      "Used to build the backend API that connects a React interface to retrieval and evaluation logic.",
+  },
+  {
+    number: "07",
+    name: "LangGraph",
+    description:
+      "Used to orchestrate stateful, multi-step AI workflows, such as an interviewer that decides when to ask follow-up questions.",
+  },
+  {
+    number: "08",
+    name: "Java",
+    description:
+      "Used to strengthen programming fundamentals, problem-solving, and understanding of object-oriented programming.",
   },
 ];
 
@@ -160,10 +184,10 @@ function AreaOfExpertise() {
           <h2 className="section__heading">Frontend Development</h2>
           <div className="section__body">
             <p>
-              My current strength is building web applications with React,
-              Redux, and Tailwind CSS, while continuing to strengthen my
-              programming fundamentals through Java and Python and improving
-              my understanding of how modern web applications are structured
+              My current strength is building web interfaces with React,
+              Tailwind CSS, and JavaScript, while continuing to strengthen my programming
+              fundamentals through Java and Python and improving my
+              understanding of how modern web applications are structured
               and built.
             </p>
           </div>
@@ -185,8 +209,8 @@ function NextStep() {
           <div className="section__body">
             <p>
               I&apos;m gradually expanding beyond frontend development,
-              picking up backend and tools like FastAPI and
-              Appwrite through hands-on projects, with the goal of becoming
+              picking up backend and AI-oriented tools like Firebase,
+              FastAPI, and LangGraph through hands-on projects, with the goal of becoming
               a capable full stack developer.
             </p>
           </div>

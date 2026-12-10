@@ -36,14 +36,14 @@ const PROJECTS = [
   },
   {
     number: "02",
-    title: "Blog Website",
+    title: "CampusReuse",
     description:
-      "A full-stack blog platform where users can sign up, log in, and create, edit, and delete posts, with authentication and post storage handled through Appwrite and global state managed with Redux.",
-    technologies: "React · Redux · Tailwind CSS · Appwrite",
+      "A marketplace and Lost & Found for BMSCE students, with real-time chat between buyers and sellers, AI-generated tags that suggest matches for lost items, impact statistics, and admin moderation.",
+    technologies: "React · Vite · Tailwind CSS · Firebase · Gemini API",
     image: null,
-    imageAlt: "Blog Website preview",
-    demoUrl: "https://blog-post-seven-flax.vercel.app/",
-    sourceUrl: "https://github.com/shubh47-stealth/BlogPost",
+    imageAlt: "CampusReuse preview",
+    demoUrl: "https://campusreuse.vercel.app/",
+    sourceUrl: "https://github.com/shubh47-stealth/CampusReuse",
     reverse: true,
   },
 ];
