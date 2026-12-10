@@ -40,7 +40,7 @@ const PROJECTS = [
     description:
       "A marketplace and Lost & Found for BMSCE students, with real-time chat between buyers and sellers, AI-generated tags that suggest matches for lost items, impact statistics, and admin moderation.",
     technologies: "React · Vite · Tailwind CSS · Firebase · Gemini API",
-    image: null,
+    image: "./campusreuse.png",
     imageAlt: "CampusReuse preview",
     demoUrl: "https://campusreuse.vercel.app/",
     sourceUrl: "https://github.com/shubh47-stealth/CampusReuse",
