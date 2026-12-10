@@ -646,10 +646,17 @@ button:focus-visible {
   overflow: hidden;
 }
 
+/* When a real screenshot is present, let the frame take the image's
+   own proportions so nothing is cropped. The fixed ratio above only
+   applies to the empty placeholder. */
+.project-image-frame:has(img) {
+  aspect-ratio: auto;
+}
+
 .project-image-frame img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
   transition: transform 0.3s ease;
 }
 
